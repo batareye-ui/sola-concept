@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="SOLA is a fictional architecture concept exploring small homes shaped around daylight, shade, and the way you live.">
+  <title>SOLA — A home drawn around the sun</title>
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/albert-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="#top" aria-label="SOLA home">
+      <svg class="wordmark-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="12" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17 2v8M17 24v8M2 17h8M24 17h8M6.4 6.4l5.7 5.7m9.8 9.8 5.7 5.7m0-21.2-5.7 5.7m-9.8 9.8-5.7 5.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="17" r="3.2" fill="currentColor"/></svg>
+      <span>SOLA<span class="wordmark-period">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+      <span class="menu-toggle-label">Menu</span><span class="menu-toggle-glyph" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="#planner">Plan a home</a>
+      <a href="#approach">The approach</a>
+      
+      <a class="nav-contact" href="#start">Start a conversation <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero atlas" aria-labelledby="hero-title">
+  <div class="exhibit">
+    <div class="frames"><img class="scene active" src="assets/sola-hero.png" alt="A small home set in its landscape" fetchpriority="high"><img class="scene" src="assets/sola-interior.jpg" alt="A sunlit interior" aria-hidden="true"><img class="scene" src="assets/sola-courtyard.jpg" alt="The garden terrace" aria-hidden="true"></div>
+    <div class="cut"><h1 id="hero-title">Living by<br><i>daylight.</i></h1>
+    <p>Small homes shaped by the sun.<br>Arrange yours, room by room.</p>
+    <a href="#planner">Draw your plan ↘</a></div>
+    <div class="view-label" aria-live="polite">01 / 03 &nbsp; The house</div>
+    <button class="next-view" type="button"><img src="assets/sola-interior.jpg" alt=""><span>Interior ↗</span></button>
+  </div>
+  <div class="folio"><span>SOLA / House study</span><div aria-label="Choose a view" role="group"><button aria-pressed="true">House</button><button aria-pressed="false">Interior</button><button aria-pressed="false">Garden</button></div><span>Concept imagery</span></div>
+</section>
+
+
+
+    <section class="planner section-pad" id="planner" aria-labelledby="planner-title">
+      <div class="planner-heading reveal">
+        <div>
+          <h2 id="planner-title">Rooms that<br>follow <span>your rhythm.</span></h2>
+        </div>
+        <p class="planner-intro">Start with a calm core. Add the spaces that make a home yours. The plan shifts as you build it.</p>
+      </div>
+
+      <div class="planner-shell reveal">
+        <div class="plan-column">
+          <div class="plan-topline"><span><span id="plan-name">01 / Courtyard</span></span><span class="plan-status"><span class="status-dot"></span><span id="module-count">3 spaces</span></span></div>
+          <div class="plan-board"><p class="move-tip" role="status">Drag a room or select it, then tap a square to move or swap.</p>
+            <svg class="floorplan" viewBox="0 -32 760 540" role="group" aria-labelledby="plan-title plan-description">
+              <title id="plan-title">Illustrative modular home plan</title>
+              <desc id="plan-description">An illustrative home plan. Choose a room arrangement, add spaces, and follow the sun to see the plan change.</desc>
+              <defs>
+                <pattern id="plan-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#26352b" stroke-opacity=".11" stroke-width="1"/></pattern>
+                <pattern id="courtyard-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v10" stroke="#e8412c" stroke-opacity=".22" stroke-width="1.3"/></pattern>
+              </defs>
+              <rect x="0" y="0" width="760" height="470" fill="url(#plan-grid)"/>
+              <g class="plan-shadow" id="plan-shadow" aria-hidden="true"><path/></g>
+              <g class="plan-rooms" id="plan-rooms">
+                <g class="room room--living" data-room="living"><rect x="270" y="154" width="260" height="190"/><text x="400" y="246" text-anchor="middle">Living room</text><text class="room-micro" x="400" y="267" text-anchor="middle">THE SHARED CORE</text><path class="window-line" d="M322 154h148"/><path class="furniture" d="M352 220h96v45h-96zM364 278h72v10h-72z"/></g>
+                <g class="room room--sleep" data-room="sleep"><rect x="80" y="154" width="190" height="190"/><text x="175" y="246" text-anchor="middle">Sleep</text><text class="room-micro" x="175" y="267" text-anchor="middle">QUIET / RETREAT</text><path class="window-line" d="M118 154h94"/><path class="furniture" d="M126 218h98v58h-98zM140 228h30v15h-30zM180 228h30v15h-30z"/></g>
+                <g class="room room--work is-hidden" data-room="work"><rect x="530" y="154" width="150" height="190"/><text x="605" y="246" text-anchor="middle">Work</text><text class="room-micro" x="605" y="267" text-anchor="middle">FOCUS / MAKE</text><path class="window-line" d="M558 154h94"/><path class="furniture" d="M556 227h96v13h-96zM572 240v28M636 240v28"/></g>
+                <g class="room room--court" data-room="court"><rect x="270" y="54" width="260" height="100"/><rect class="court-fill" x="270" y="54" width="260" height="100" fill="url(#courtyard-hatch)"/><text x="400" y="105" text-anchor="middle">Garden court</text><text class="room-micro" x="400" y="126" text-anchor="middle">OUTDOOR / IN-BETWEEN</text><circle class="plant-mark" cx="330" cy="104" r="10"/><circle class="plant-mark" cx="470" cy="104" r="10"/></g>
+                <g class="room room--porch is-hidden" data-room="porch"><rect x="270" y="344" width="260" height="76"/><text x="400" y="382" text-anchor="middle">Deep porch</text><text class="room-micro" x="400" y="400" text-anchor="middle">A PLACE IN THE SHADE</text></g>
+              </g>
+              <g class="sun-ray" id="sun-ray" aria-hidden="true"><path d="M650 18v12"/><circle cx="650" cy="18" r="15"/><path d="M650 0v-10M650 46v-10M632 18h-10M688 18h-10M637 5l-7-7M670 38l-7-7M663 5l7-7M630 38l7-7"/></g>
+              <g class="plan-compass" transform="translate(695 386)"><path d="M0 24V-16M0-16l-7 11M0-16l7 11"/><text x="0" y="42" text-anchor="middle">N</text></g>
+              <g class="plan-dimension"><path d="M80 478h600M80 472v12M680 472v12"/><text x="380" y="497" text-anchor="middle">SAMPLE FOOTPRINT · NOT TO SCALE</text></g>
+            </svg>
+            <div class="plan-legend"><span><i class="legend-mark legend-mark--sun"></i> Sun path</span><span><i class="legend-mark legend-mark--shade"></i> Moving shade</span><span class="legend-hint">Illustrative plan — not an architectural drawing</span></div>
+          </div>
+          <div class="sun-control">
+            <div class="sun-control-heading"><label for="daylight-time">Follow the light</label><output id="time-output" for="daylight-time">10:00</output></div>
+            <input id="daylight-time" type="range" min="7" max="18" step="1" value="10" aria-describedby="time-help">
+            <div class="time-scale"><span>7 AM</span><span>12 PM</span><span>6 PM</span></div>
+            <p class="sr-only" id="time-help">Change the illustrative hour to move the sun mark and shadow through the plan.</p>
+          </div>
+        </div>
+
+        <aside class="plan-controls" aria-label="Choose home spaces">
+          <div class="control-heading"><h3>Make it yours</h3><p>Add a space to see the plan take shape.</p></div>
+          <fieldset class="module-list">
+            <legend class="sr-only">Home modules</legend>
+            <button class="module-option" type="button" data-module="sleep" aria-pressed="true"><span class="module-icon module-icon--sleep" aria-hidden="true"></span><span class="module-copy"><strong>Sleep room</strong><small>A quieter corner to switch off</small></span><span class="module-toggle" aria-hidden="true"></span></button>
+            <button class="module-option" type="button" data-module="work" aria-pressed="false"><span class="module-icon module-icon--work" aria-hidden="true"></span><span class="module-copy"><strong>Work nook</strong><small>A place for focused mornings</small></span><span class="module-toggle" aria-hidden="true"></span></button>
+            <button class="module-option" type="button" data-module="court" aria-pressed="true"><span class="module-icon module-icon--court" aria-hidden="true"></span><span class="module-copy"><strong>Garden court</strong><small>Bring the outside between rooms</small></span><span class="module-toggle" aria-hidden="true"></span></button>
+            <button class="module-option" type="button" data-module="porch" aria-pressed="false"><span class="module-icon module-icon--porch" aria-hidden="true"></span><span class="module-copy"><strong>Deep porch</strong><small>Stretch the living space outdoors</small></span><span class="module-toggle" aria-hidden="true"></span></button>
+          </fieldset>
+          <fieldset class="layout-options">
+            <legend>Move rooms</legend>
+            <div class="layout-picker" role="group" aria-label="Room arrangements">
+              <button class="layout-option" type="button" data-layout="courtyard" aria-pressed="true"><strong>Courtyard</strong><small>Garden between rooms</small></button>
+              <button class="layout-option" type="button" data-layout="quiet-wing" aria-pressed="false"><strong>Quiet wing</strong><small>Sleep moves to the east</small></button>
+              <button class="layout-option" type="button" data-layout="garden-edge" aria-pressed="false"><strong>Garden edge</strong><small>Garden + porch share the sun</small></button>
+            </div>
+          </fieldset>
+          <div class="plan-summary"><span>Current composition</span><strong id="plan-summary">Living · Sleep · Garden court</strong></div>
+          <a class="button button-dark" href="#start">Talk through your place <span class="button-arrow" aria-hidden="true">↗</span></a>
+          <p class="demo-disclaimer">A spatial concept only. It does not assess structure, sunlight, or building performance.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="approach section-pad" id="approach" aria-labelledby="approach-title">
+      <div class="approach-intro reveal">
+        <h2 id="approach-title">The plan begins<br>with <span>the sky.</span></h2>
+        <p class="approach-lede">Before rooms are placed, we look at what a place already gives you: the morning light, the noon shade, the breeze you can invite inside.</p>
+      </div>
+      <div class="approach-visual reveal" data-parallax="-0.025">
+        <img src="assets/sola-room.jpg" alt="Sunlit interior with a long glazed wall and open timber stair" loading="lazy" width="1800" height="1200">
+        <div class="approach-annotation approach-annotation--one"><span class="annotation-dot"></span> Light moves through the room</div>
+        <div class="approach-annotation approach-annotation--two"><span class="annotation-dot"></span> A threshold holds the shade</div>
+        <svg class="approach-contour" viewBox="0 0 700 460" aria-hidden="true"><path d="M-35 360C124 254 148 168 287 176s172 152 305 110 150-163 229-198"/><path d="M-35 389C124 283 148 197 287 205s172 152 305 110 150-163 229-198"/><path d="M-35 418C124 312 148 226 287 234s172 152 305 110 150-163 229-198"/></svg>
+      </div>
+      <div class="approach-notes reveal">
+        <div class="note-rule"></div>
+        <p>Instead of treating climate as a checklist, SOLA makes it part of the room: where the window opens, where the roof reaches, and where you want to linger.</p>
+        <a class="text-link" href="#planner">Try the sample plan <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    
+
+    <section class="process section-pad" aria-labelledby="process-title">
+      <div class="process-head reveal"><h2 id="process-title">Start with a place.<br><span>Shape what matters.</span></h2></div>
+      <div class="process-flow reveal">
+        <article class="process-step"><span class="step-marker" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M6 27 26 7l4 4-20 20-5 1zM22 11l4 4M6 27l4 4"/></svg></span><h3>Bring the site</h3><p>Tell us about the light, the landscape, and the way you want to spend your days.</p></article>
+        <article class="process-step"><span class="step-marker" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M5 28V8h26v20zM5 18h26M17 8v20M24 8v10M24 23v5"/></svg></span><h3>Shape a plan</h3><p>Explore a spatial idea together, adjusting the layout around your priorities.</p></article>
+        <article class="process-step"><span class="step-marker" aria-hidden="true"><svg viewBox="0 0 36 36"><path d="M5 29h26M8 29V17l10-9 10 9v12M13 29v-8h10v8M4 11l3-3M29 8l3 3"/></svg></span><h3>Make it real</h3><p>Develop the concept with the right local professionals for your place and project.</p></article>
+      </div>
+      <p class="process-note">Project delivery, permits, engineering, and construction services depend on location and are not represented by this concept page.</p>
+    </section>
+
+    <section class="contact section-pad" id="start" aria-labelledby="contact-title">
+      <div class="contact-orbit contact-orbit--one" aria-hidden="true"></div><div class="contact-orbit contact-orbit--two" aria-hidden="true"></div>
+      <div class="contact-copy reveal"><h2 id="contact-title">Tell us about<br><em>your piece of sky.</em></h2><p>A landscape, a small footprint, a way of living you want to make room for. Start with what you know.</p></div>
+      <form class="contact-form reveal" id="contact-form">
+        <label for="email">Your email</label>
+        <div class="email-field"><input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required><button class="button button-primary" type="submit">Start a conversation <span class="button-arrow" aria-hidden="true">↗</span></button></div>
+        <label class="privacy-check"><input type="checkbox" name="consent" required><span>I understand this concept form is a demo and will not send a message.</span></label>
+        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        <p class="form-footnote">Concept project · Form delivery is not connected.</p>
+      </form>
+      <div class="contact-sun" aria-hidden="true"><span></span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="#top" aria-label="SOLA home"><svg class="wordmark-mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="12" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M17 2v8M17 24v8M2 17h8M24 17h8M6.4 6.4l5.7 5.7m9.8 9.8 5.7 5.7m0-21.2-5.7 5.7m-9.8 9.8-5.7 5.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="17" cy="17" r="3.2" fill="currentColor"/></svg><span>SOLA<span class="wordmark-period">.</span></span></a>
+    <p>A home concept shaped by light, land, and life.</p>
+    <nav aria-label="Footer navigation"><a href="#approach">Approach</a><a href="#planner">Sample plan</a><a href="#start">Contact</a></nav>
+    <span class="footer-note">Independent concept project · 2026</span>
+    <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+  </footer>
+</body>
+</html>
+

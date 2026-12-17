@@ -1,0 +1,8 @@
+.impeccable/
+.vercel/
+*.prompt.txt
+DESIGN.md
+PRODUCT.md
+SURFACE.md
+.env*
+node_modules/
